@@ -138,10 +138,10 @@ While this effect can be incredibly powerful for trading and acquiring resources
 
 | Piece       | Durability | Damage values | Enchantability | Toughness | Knockback |
 |------------|-----------|--------------|-----------|---------------|----------------|
-| **Amethyst Helmet**  | 220 | 3 | 30 | 0 | 0 |
-| **Amethyst Chestplate** | 320 | 7 | 30 | 0 | 0 |
-| **Amethyst Leggings** | 300 | 6 | 30 | 0 | 0 |
-| **Amethyst Boots**    | 260 | 2 | 30 | 0 | 0 |  
+| **Emerald Helmet**  | 110 | 2 | 10 | 0 | 0 |
+| **Emerald Chestplate** | 160 | 5 | 10 | 0 | 0 |
+| **Emerald Leggings** | 150 | 4 | 10 | 0 | 0 |
+| **Emerald Boots**    | 130 | 1 | 10 | 0 | 0 |  
   
 ![Emerald Armor Set](https://github.com/user-attachments/assets/0614c691-b81d-4a09-b7e1-6f776ff42238)  
 
