@@ -105,8 +105,7 @@ The **Lapis Lazuli set** serves as a counterpart to the Amethyst set, but also a
 ![Lapis Lazuli Armor Set](https://github.com/user-attachments/assets/4ad8334c-1d0b-436f-b249-6d526fbae0ca)  
 
 <br>  
----
-  
+
 # 💚 Emerald set
 
 ### ⛏️ Tools  
