@@ -1,96 +1,153 @@
-# **Item List & Stats**
-
 ### 🔍 Overview  
 This page provides a detailed breakdown of all the **tools and armor** introduced in the mod, along with their **durability, mining speed, attack damage, enchantability, and special traits**.  
 
-<br><br>
+<br>
 
-# **⚒️ Tool Sets**
-
-### **🔮 Amethyst Tools**  
-| Tool      | Durability | Mining Speed | Attack Damage | Enchantability | Special Traits |
-|-----------|-----------|-------------|---------------|---------------|----------------|
-| **Amethyst Pickaxe** | TBD | TBD | TBD | TBD | High enchantability, effective against magical blocks. |
-| **Amethyst Axe**     | TBD | TBD | TBD | TBD | Powerful against wooden structures. |
-| **Amethyst Shovel**  | TBD | TBD | TBD | TBD | Faster excavation. |
-| **Amethyst Hoe**     | TBD | TBD | TBD | TBD | Increased farming efficiency. |
-| **Amethyst Sword**   | TBD | TBD | TBD | TBD | High attack speed, slightly lower durability. |
-
-<br><br>
-### **🪙 Copper Tools**  
-| Tool      | Durability | Mining Speed | Attack Damage | Enchantability | Special Traits |
-|-----------|-----------|-------------|---------------|---------------|----------------|
-| **Copper Pickaxe** | TBD | TBD | TBD | TBD | Early-game alternative to stone. |
-| **Copper Axe**     | TBD | TBD | TBD | TBD | Good for chopping but wears out quickly. |
-| **Copper Shovel**  | TBD | TBD | TBD | TBD | Faster digging than stone. |
-| **Copper Hoe**     | TBD | TBD | TBD | TBD | Useful for beginner farming. |
-| **Copper Sword**   | TBD | TBD | TBD | TBD | Decent early-game weapon. |
-
-<br><br>
-### **💙 Lapis Lazuli Tools**  
-| Tool      | Durability | Mining Speed | Attack Damage | Enchantability | Special Traits |
-|-----------|-----------|-------------|---------------|---------------|----------------|
-| **Lapis Lazuli Pickaxe** | TBD | TBD | TBD | TBD | Balanced mid-game tool. |
-| **Lapis Lazuli Axe**     | TBD | TBD | TBD | TBD | High enchantability, great for precision work. |
-| **Lapis Lazuli Shovel**  | TBD | TBD | TBD | TBD | Efficient for quick digging. |
-| **Lapis Lazuli Hoe**     | TBD | TBD | TBD | TBD | Magic-friendly farming tool. |
-| **Lapis Lazuli Sword**   | TBD | TBD | TBD | TBD | More enchantable than gold, with better durability. |
-
-<br><br>
-
-### **💚 Emerald Tools**  
-| Tool      | Durability | Mining Speed | Attack Damage | Enchantability | Special Traits |
-|-----------|-----------|-------------|---------------|---------------|----------------|
-| **Emerald Pickaxe** | TBD | TBD | TBD | TBD | High-tier tool with long durability. |
-| **Emerald Axe**     | TBD | TBD | TBD | TBD | Deals extra damage to villagers & pillagers. |
-| **Emerald Shovel**  | TBD | TBD | TBD | TBD | Extremely durable for large excavation projects. |
-| **Emerald Hoe**     | TBD | TBD | TBD | TBD | Great for large-scale farming. |
-| **Emerald Sword**   | TBD | TBD | TBD | TBD | Strong, durable, and well-balanced for combat. |
-
-<br><br>
-# **🛡️ Armor Sets**
-
-### **🔮 Amethyst Armor**  
-| Piece       | Durability | Armor Points | Toughness | Enchantability | Special Traits |
-|------------|-----------|--------------|-----------|---------------|----------------|
-| **Amethyst Helmet**  | TBD | TBD | TBD | TBD | Balanced mid-tier protection. |
-| **Amethyst Chestplate** | TBD | TBD | TBD | TBD | Highly enchantable, good magic synergy. |
-| **Amethyst Leggings** | TBD | TBD | TBD | TBD | Provides solid durability. |
-| **Amethyst Boots**    | TBD | TBD | TBD | TBD | Slightly increased movement speed. |
-
-<br><br>
+# 🪙 Copper set
   
-### **🪙 Copper Armor**  
-| Piece       | Durability | Armor Points | Toughness | Enchantability | Special Traits |
+The **Copper set** serves as a viable **early-game alternative to Iron tools** while providing a useful way to repurpose excess Copper. Designed to be slightly more efficient than Iron, it comes at the cost of reduced durability, **offering a strategic trade-off**. Players can choose between **efficiency **and **longevity**, depending on their resources and short-term goals.
+  
+**In summary:** Slightly more efficient than Iron, but less durable.   
+   
+### ⛏️ Tools  
+
+| Tool      | Efficiency | Enchantability  | Attack Damage | Atack Speed | Number of use |  
+|-----------|-----------|-------------|---------------|---------------|----------------|
+| **Copper Pickaxe** | 7 | 15 | 2 | 1.2 | 200 |
+| **Copper Axe**     | 7 | 15 | 7 | 1 | 200 |
+| **Copper Shovel**  | 7 | 15 | 2.3 | 1 | 200 |
+| **Copper Hoe**     | 7 | 15 | 1 | 3 | 200 |
+| **Copper Sword**   | 7 | 15 | 6.2 | 1.6 | 200 |
+  
+![Copper Tool Set](https://github.com/user-attachments/assets/c5cce522-a6b9-434a-88af-8ae5ba86e841)  
+  
+<br>  
+
+  
+### 🛡️ Armor   
+  
+| Piece       | Durability | Damage values | Enchantability | Toughness | Knockback |
 |------------|-----------|--------------|-----------|---------------|----------------|
-| **Copper Helmet**  | TBD | TBD | TBD | TBD | Early-game armor with basic protection. |
-| **Copper Chestplate** | TBD | TBD | TBD | TBD | A step up from leather armor. |
-| **Copper Leggings** | TBD | TBD | TBD | TBD | Moderate durability. |
-| **Copper Boots**    | TBD | TBD | TBD | TBD | Offers slight fall damage reduction. |
+| **Copper Helmet**  | 143 | 2 | 15 | 0 | 0 |
+| **Copper Chestplate** | 208 | 5 | 15 | 0 | 0 |
+| **Copper Leggings** | 195 | 4 | 15 | 0 | 0 |
+| **Copper Boots**    | 169 | 1 | 15 | 0 | 0 |  
 
-<br><br>
+![Copper Armor Set](https://github.com/user-attachments/assets/8c887ea4-f285-4aa3-85af-0e1a94f511a8)  
 
-### **💙 Lapis Lazuli Armor**  
-| Piece       | Durability | Armor Points | Toughness | Enchantability | Special Traits |
+<br>
+
+
+# 🔮 Amethyst set  
+  
+The **Amethyst set** is designed to be a solid intermediate between Iron and Diamond tools. It offers higher enchantability than Iron, making it a great choice for players who optimize their gear with enchantments. While less durable than Diamond, Amethyst tools are far more reliable than Gold, especially when enchanted wisely.
+
+**In summary:** High enchantability, efficient tools, but weaker than Diamond in raw durability.  
+   
+### ⛏️ Tools 
+  
+| Tool      | Efficiency | Enchantability  | Attack Damage | Atack Speed | Number of use |  
+|-----------|-----------|-------------|---------------|---------------|----------------|
+| **Amethyst Pickaxe** | 7 | 30 | 3 | 1.2 | 800 |
+| **Amethyst Axe**     | 7 | 30 | 8 | 1 | 800 | 
+| **Amethyst Shovel**  | 7 | 30 | 2.5 | 1 | 800 |
+| **Amethyst Hoe**     | 7 | 30 | 1 | 4 | 800 | 
+| **Amethyst Sword**   | 7 | 30 | 6 | 1.6 | 800 | 
+  
+![Amethyst Tool Set](https://github.com/user-attachments/assets/dbf84dc7-097b-4eeb-b252-e46683b2d073)    
+  
+<br>  
+
+  
+### 🛡️ Armor   
+  
+| Piece       | Durability | Damage values | Enchantability | Toughness | Knockback |
 |------------|-----------|--------------|-----------|---------------|----------------|
-| **Lapis Lazuli Helmet**  | TBD | TBD | TBD | TBD | High enchantability, good balance. |
-| **Lapis Lazuli Chestplate** | TBD | TBD | TBD | TBD | Offers decent magical protection. |
-| **Lapis Lazuli Leggings** | TBD | TBD | TBD | TBD | More durable than gold, but more enchantable. |
-| **Lapis Lazuli Boots**    | TBD | TBD | TBD | TBD | Enhances underwater movement. |
+| **Amethyst Helmet**  | 220 | 3 | 30 | 0 | 0 |
+| **Amethyst Chestplate** | 320 | 7 | 30 | 0 | 0 |
+| **Amethyst Leggings** | 300 | 6 | 30 | 0 | 0 |
+| **Amethyst Boots**    | 260 | 2 | 30 | 0 | 0 |  
 
-<br><br>
+![Amethyst Armor Set](https://github.com/user-attachments/assets/d04c8c82-fc70-427a-91d5-5ffbf8c5f5f6)  
 
-### **💚 Emerald Armor**  
-| Piece       | Durability | Armor Points | Toughness | Enchantability | Special Traits |
+<br>  
+
+# 💙 Lapis Lazuli set  
+The **Lapis Lazuli set** serves as a counterpart to the Amethyst set, but also as a high tier alternative to iron set. Like Amethyst, it is highly enchantable, but it is designed as a tank-oriented set. The set as less attack speed, but more attack dammage. While not as efficient as Diamond, Lapis tools offer significantly higher durability, allowing players to focus enchantments on other aspects rather than just longevity.   
+  
+**In summary:** Highly enchantable, extremely durable, but less efficient than Diamond.  
+  
+### ⛏️ Tools  
+    
+| Tool      | Efficiency | Enchantability  | Attack Damage | Atack Speed | Number of use |  
+|-----------|-----------|-------------|---------------|---------------|----------------|
+| **Lapis Lazuli Pickaxe** | 6 | 20 | 5.5 | 1 | 1200 |
+| **Lapis Lazuli Axe**     | 6 | 20 | 10 | 0.8 | 1200 |
+| **Lapis Lazuli Shovel**  | 6 | 20 | 3 | 1 | 1200 |
+| **Lapis Lazuli Hoe**     | 6 | 20 | 1.2 | 1 | 1200 |
+| **Lapis Lazuli Sword**   | 6 | 20 | 8 | 1.2 | 1200 |
+  
+![Lapis Lazuli Tool Set](https://github.com/user-attachments/assets/8abaaef1-388e-4655-8fb2-46eef89b2eea)
+
+  
+<br>  
+
+ 
+### 🛡️ Armor   
+  
+| Piece       | Durability | Damage values | Enchantability | Toughness | Knockback |
 |------------|-----------|--------------|-----------|---------------|----------------|
-| **Emerald Helmet**  | TBD | TBD | TBD | TBD | High durability, top-tier protection. |
-| **Emerald Chestplate** | TBD | TBD | TBD | TBD | One of the strongest non-netherite armors. |
-| **Emerald Leggings** | TBD | TBD | TBD | TBD | High durability, great for long adventures. |
-| **Emerald Boots**    | TBD | TBD | TBD | TBD | Provides slight knockback resistance. |
+| **Lapis Lazuli Helmet**  | 275 | 2 | 20 | 1 | 0.1 |
+| **Lapis Lazuli Chestplate** | 400 | 5 | 20 | 1 | 0.1 |
+| **Lapis Lazuli Leggings** | 375 | 6 | 20 | 1 | 0.1 |
+| **Lapis Lazuli Boots**    | 325 | 3 | 20 | 1 | 0.1 |  
 
-<br><br>
+![Lapis Lazuli Armor Set](https://github.com/user-attachments/assets/4ad8334c-1d0b-436f-b249-6d526fbae0ca)  
 
-## ✨ **Special Features**  
+<br>  
+---
+  
+# 💚 Emerald set
+
+### ⛏️ Tools  
+
+The Emerald tool set comes with** unique features.** When the player holds an Emerald tool, they receive the **Luck status effect**, increasing their chances of obtaining better loot from chests.
+While this effect is highly valuable for exploration, Emerald tools are not very durable and have low enchantability, making them a strategic choice rather than a powerhouse option. To fully benefit from their effects, players will need to plan carefully and balance their resources wisely. 
+  
+**In summary:** Low durability, mid-tier efficiency, but grants a unique effect when equipped.  
+
+| Tool      | Efficiency | Enchantability  | Attack Damage | Atack Speed | Number of use |  
+|-----------|-----------|-------------|---------------|---------------|----------------|
+| **Emerald Pickaxe** | 6 | 10 | 2 | 1.2 | 60 |
+| **Emerald Axe**     | 6 | 10 | 7 | 1 | 60 |
+| **Emerald Shovel**  | 6 | 10 | 1.25 | 1 | 60 |
+| **Emerald Hoe**     | 6 | 10 | 1 | 1 | 60 |
+| **Emerald Sword**   | 6 | 10 | 4 | 1.6 | 60 |
+  
+![Emerald Tool Set](https://github.com/user-attachments/assets/99756865-cb2f-438b-acae-b52f6cef8842)
+  
+<br>  
+
+### 🛡️ Armor    
+
+On the other hand, the Emerald armor set grants the player the **Hero of the Village status effect**. The effect's tier scales based on how many pieces of the set are equipped and disappears immediately when the armor is removed.
+
+While this effect can be incredibly powerful for trading and acquiring resources, the armor itself is fragile and offers limited protection. Wearing it can make you rich quickly, but it also leaves you vulnerable to danger, making it a high-risk, high-reward choice.  
+
+**In summary:** Low durability, but grants a unique effect when equipped.  
+
+| Piece       | Durability | Damage values | Enchantability | Toughness | Knockback |
+|------------|-----------|--------------|-----------|---------------|----------------|
+| **Amethyst Helmet**  | 220 | 3 | 30 | 0 | 0 |
+| **Amethyst Chestplate** | 320 | 7 | 30 | 0 | 0 |
+| **Amethyst Leggings** | 300 | 6 | 30 | 0 | 0 |
+| **Amethyst Boots**    | 260 | 2 | 30 | 0 | 0 |  
+  
+![Emerald Armor Set](https://github.com/user-attachments/assets/0614c691-b81d-4a09-b7e1-6f776ff42238)  
+
+<br>  
+  
+# ✨ **Special Features**  
 - 🏹 **Trimmable & Enchantable** – All new armors support **trims and enchantments**, allowing full customization.  
 - 🛠️ **Balanced Crafting** – The recipes are designed to ensure a **fair gameplay experience** without making vanilla gear obsolete.  
 - ⚖️ **Strategic Choices** – Each material offers different strengths and trade-offs, fitting various playstyles.  
