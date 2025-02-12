@@ -1,11 +1,10 @@
-### 🔍 Overview  
 This page provides a detailed breakdown of all the **tools and armor** introduced in the mod, along with their **durability, mining speed, attack damage, enchantability, and special traits**.  
 
 <br>
 
 # 🪙 Copper set
   
-The **Copper set** serves as a viable **early-game alternative to Iron tools** while providing a useful way to repurpose excess Copper. Designed to be slightly more efficient than Iron, it comes at the cost of reduced durability, **offering a strategic trade-off**. Players can choose between **efficiency **and **longevity**, depending on their resources and short-term goals.
+The **Copper set** serves as a viable **early-game alternative to Iron tools** while providing a useful way to repurpose excess Copper. Designed to be slightly more efficient than Iron, it comes at the cost of reduced durability, **offering a strategic trade-off**. Players can choose between **efficiency** and **longevity**, depending on their resources and short-term goals.
   
 **In summary:** Slightly more efficient than Iron, but less durable.   
    
@@ -73,9 +72,9 @@ The **Amethyst set** is designed to be a solid intermediate between Iron and Dia
 <br>  
 
 # 💙 Lapis Lazuli set  
-The **Lapis Lazuli set** serves as a counterpart to the Amethyst set, but also as a high tier alternative to iron set. Like Amethyst, it is highly enchantable, but it is designed as a tank-oriented set. The set as less attack speed, but more attack dammage. While not as efficient as Diamond, Lapis tools offer significantly higher durability, allowing players to focus enchantments on other aspects rather than just longevity.   
+The **Lapis Lazuli set** serves as a counterpart to the Amethyst set, but also as a high tier alternative to iron set. Like Amethyst, it is highly enchantable, but it is designed as a tank-oriented set. The set as less attack speed, but more attack dammage. While not as efficient as Diamond, Lapis tools offer significantly higher durability than iron, allowing players to focus enchantments on other aspects rather than just longevity.   
   
-**In summary:** Highly enchantable, extremely durable, but less efficient than Diamond.  
+**In summary:** Highly enchantable, extremely durable, but as efficient as iron tools.  
   
 ### ⛏️ Tools  
     
@@ -110,7 +109,7 @@ The **Lapis Lazuli set** serves as a counterpart to the Amethyst set, but also a
 
 ### ⛏️ Tools  
 
-The Emerald tool set comes with** unique features.** When the player holds an Emerald tool, they receive the **Luck status effect**, increasing their chances of obtaining better loot from chests.
+The Emerald tool set comes with **unique features.** When the player holds an Emerald tool, they receive the **Luck status effect**, increasing their chances of obtaining better loot from chests.
 While this effect is highly valuable for exploration, Emerald tools are not very durable and have low enchantability, making them a strategic choice rather than a powerhouse option. To fully benefit from their effects, players will need to plan carefully and balance their resources wisely. 
   
 **In summary:** Low durability, mid-tier efficiency, but grants a unique effect when equipped.  
