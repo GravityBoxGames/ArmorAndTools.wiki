@@ -1,6 +1,26 @@
 On this page, you’ll find all the crafting recipes added by this mod.
 If you're looking to craft a specific item, just take a quick look here!
 
+# 🏆 Advancements
+
+### Shiny Gems
+* Unlocks when the player has 1 to 64 _amethyst shards_ in their inventory.
+* Grants access to the crafting recipes for all _amethyst tools_ and armor items.  
+
+### Heavy Copper
+* Unlocks when the player has 1 to 64 _copper ingot_ in their inventory.
+* Grants access to the crafting recipes for all _copper tools_ and armor items.  
+
+### My Precious
+* Unlocks when the player has 1 to 64 _emerald_ in their inventory.
+* Grants access to the crafting recipes for all _emerald tools_ and armor items.  
+
+### Pretty Rocks
+* Unlocks when the player has 1 to 64 _lapis lazuli_ in their inventory.
+* Grants access to the crafting recipes for all _lapis lazuli tools_ and armor items.  
+
+<br>
+
 # 🪙 Copper Set  
 
 ![Copper Tool Set](https://github.com/user-attachments/assets/9f1d8732-ca4a-402c-9f86-387d346632a6)
