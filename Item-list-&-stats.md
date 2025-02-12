@@ -71,7 +71,7 @@ The **Amethyst set** is designed to be a solid intermediate between Iron and Dia
 
 <br>  
 
-# 💙 Lapis Lazuli set  
+# 🔷 Lapis Lazuli set  
 The **Lapis Lazuli set** serves as a counterpart to the Amethyst set, but also as a high tier alternative to iron set. Like Amethyst, it is highly enchantable, but it is designed as a tank-oriented set. The set as less attack speed, but more attack dammage. While not as efficient as Diamond, Lapis tools offer significantly higher durability than iron, allowing players to focus enchantments on other aspects rather than just longevity.   
   
 **In summary:** Highly enchantable, extremely durable, but as efficient as iron tools.  
@@ -105,7 +105,7 @@ The **Lapis Lazuli set** serves as a counterpart to the Amethyst set, but also a
 
 <br>  
 
-# 💚 Emerald set
+# 🟩 Emerald set
 
 ### ⛏️ Tools  
 
