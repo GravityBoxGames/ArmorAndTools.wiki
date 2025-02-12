@@ -20,7 +20,7 @@ Explore the wiki to learn more about crafting recipes, item stats, and gameplay 
 
 <br>  
  
-## 📃Table Of Content    
+## 📃 Table Of Content    
 - [Item list & stats](https://github.com/GravityBoxGames/ArmorAndTools/wiki/Item-list-&-stats)  
 - [Crafting recipes](https://github.com/GravityBoxGames/ArmorAndTools/wiki/Crafting-Recipe)
 - [Known Issues]()
