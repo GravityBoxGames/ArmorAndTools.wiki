@@ -129,11 +129,15 @@ While this effect is highly valuable for exploration, Emerald tools are not very
 
 ### 🛡️ Armor    
 
-On the other hand, the Emerald armor set grants the player the **Hero of the Village status effect**. The effect's tier scales based on how many pieces of the set are equipped and disappears immediately when the armor is removed.
+On the other hand, the **Emerald armor set** grants the player the **Hero of the Village** status effect. The effect's tier scales based on how many pieces of the set are equipped and disappears immediately when the armor is removed.
 
-While this effect can be incredibly powerful for trading and acquiring resources, the armor itself is fragile and offers limited protection. Wearing it can make you rich quickly, but it also leaves you vulnerable to danger, making it a high-risk, high-reward choice.  
+While this effect is incredibly powerful for trading and acquiring resources, the armor itself is fragile and offers limited protection. Additionally, **each trade while wearing this armor damages it**, reducing 1/5 of its total durability per trade if the armor is not enchanted.
 
-**In summary:** Low durability, but grants a unique effect when equipped.  
+Wearing it can make you rich quickly, but it also leaves you vulnerable to danger, making it a high-risk, high-reward choice.
+
+**In summary:** Low durability, but grants a unique effect when equipped.
+
+
 
 | Piece       | Durability | Damage values | Enchantability | Toughness | Knockback |
 |------------|-----------|--------------|-----------|---------------|----------------|
