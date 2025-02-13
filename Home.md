@@ -14,7 +14,7 @@ The goal of this mod is to give new life to underutilized materials by making th
   
 ✅ **Balanced progression** – Lapis and Amethyst armors serve as durable alternatives to gold and offer a better mid-tier between Gold/Iron and Diamond.  
   
-✅ **Unique material advantages** – Lapis and Amethyst armor are almost as durable as Iron but far more enchantable than Gold, providing an interesting trade-off.  
+✅ **Unique material advantages** – Lapis and Amethyst armor are almost as durable as Iron but far more enchantable, providing an interesting trade-off.  
   
 ✅ **Enhanced customization** – All new armors can be trimmed, enchanted, and used decoratively, offering more personalization options for your character and builds.  
   
