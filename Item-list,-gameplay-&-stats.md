@@ -136,14 +136,18 @@ Wearing it can make you rich quickly, but it also leaves you vulnerable to dange
 
 **In summary:** Low durability, but grants a unique effect when equipped.
 
-
-
-| Piece       | Durability | Damage values | Enchantability | Toughness | Knockback |
-|------------|-----------|--------------|-----------|---------------|----------------|
-| **Emerald Helmet**  | 110 | 2 | 10 | 0 | 0 |
-| **Emerald Chestplate** | 160 | 5 | 10 | 0 | 0 |
-| **Emerald Leggings** | 150 | 4 | 10 | 0 | 0 |
-| **Emerald Boots**    | 130 | 1 | 10 | 0 | 0 |  
+| Piece       | Durability | Damage values | Enchantability | Toughness | Knockback | Effect |
+|------------|-----------|--------------|-----------|---------------|----------------|----------------|
+| **Emerald Helmet**  | 110 | 2 | 10 | 0 | 0 | Increase the level of the Emerald Set effect by 1 |
+| **Emerald Chestplate** | 160 | 5 | 10 | 0 | 0 | Increase the level of the Emerald Set effect by 1 |
+| **Emerald Leggings** | 150 | 4 | 10 | 0 | 0 | Increase the level of the Emerald Set effect by 1 |
+| **Emerald Boots**    | 130 | 1 | 10 | 0 | 0 | Increase the level of the Emerald Set effect by 1 |  
+  
+Emerald set effect : 
+* Level 1 : 
+* Level 2 : 
+* Level 3 : 
+* Level 4 : 
   
 ![Emerald Armor Set](https://github.com/user-attachments/assets/0614c691-b81d-4a09-b7e1-6f776ff42238)  
 
