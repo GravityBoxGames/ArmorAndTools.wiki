@@ -143,11 +143,11 @@ Wearing it can make you rich quickly, but it also leaves you vulnerable to dange
 | **Emerald Leggings** | 150 | 4 | 10 | 0 | 0 | Increase the level of the Emerald Set effect by 1 |
 | **Emerald Boots**    | 130 | 1 | 10 | 0 | 0 | Increase the level of the Emerald Set effect by 1 |  
   
-Emerald set effect : 
-* Level 1 : 
-* Level 2 : 
-* Level 3 : 
-* Level 4 : 
+### Emerald set effect : 
+* **Level 1** : apply the effect Hero Of The Village I
+* **Level 2** : apply the effect Hero Of The Village II
+* **Level 3** : apply the effect Hero Of The Village III
+* **Level 4** : apply the effect Hero Of The Village IV and make all entities in a square cube of 4 block face the player
   
 ![Emerald Armor Set](https://github.com/user-attachments/assets/0614c691-b81d-4a09-b7e1-6f776ff42238)  
 
